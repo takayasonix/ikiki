@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>ikiki · ストア用スクリーンショット</title>
+    <link rel="stylesheet" href="store.css">
+    <style>
+      body { position: relative; width: 1280px; height: 800px; }
+      .brand { position: absolute; left: 72px; top: 60px; display: flex; align-items: center; gap: 16px; font-size: 54px; font-weight: 700; letter-spacing: -.03em; }
+      .brand img { width: 76px; height: 76px; }
+      h1 { position: absolute; left: 72px; top: 164px; margin: 0; font-size: 60px; line-height: 1.28; letter-spacing: -.02em; }
+      .lead { position: absolute; left: 72px; top: 336px; margin: 0; color: #55566a; font-size: 22px; line-height: 1.7; }
+      .how { position: absolute; right: 72px; top: 180px; display: grid; justify-items: center; gap: 30px; }
+      .how .keys { font-size: 34px; }
+      .how h2 { margin: 0; font-size: 38px; letter-spacing: -.01em; }
+      iframe { position: absolute; left: 0; top: 440px; width: 1280px; height: 330px; border: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- Copy follows https://ikiki.takayaso.com/ja and /en. -->
+    <div class="brand"><img src="/assets/icons/icon-1024.png" alt="">ikiki</div>
+    <h1><span data-en="Back to that tab">あのタブへ</span><br><span class="accent" data-en="Without missing a beat">もっと軽やかに</span></h1>
+    <p class="lead" data-en="Research, write, and jump right back.<br>Your recent tabs, one shortcut away.">調べて、書いて、また戻る。<br>最近使ったタブを、ショートカットひとつで。</p>
+    <div class="how">
+      <div class="keys"><span class="key">Alt / ⌥</span><span class="plus">＋</span><span class="key hot">Q</span></div>
+      <h2 data-en="Press. Choose. Release.">押す、選ぶ、離す</h2>
+    </div>
+    <iframe title="ikiki"></iframe>
+    <script type="module">
+      import { english } from './sites.js';
+      if (english) {
+        document.documentElement.lang = 'en';
+        for (const element of document.querySelectorAll('[data-en]')) element.innerHTML = element.dataset.en;
+      }
+      document.querySelector('iframe').src = `frame.html${location.search}`;
+    </script>
+  </body>
+</html>

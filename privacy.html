@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="settingsPageTitle">ikikiのプレビュー設定</title>
+    <link rel="stylesheet" href="privacy.css">
+    <script type="module" src="privacy.js"></script>
+  </head>
+  <body hidden>
+    <main>
+      <div class="brand" aria-hidden="true">i</div>
+      <p class="eyebrow">ikiki</p>
+      <h1 id="title" data-i18n="settingsHeading">プレビュー設定</h1>
+      <p class="lead" data-i18n="settingsLead">最近使ったタブを見分けやすくするため、表示中のページを自動撮影して縮小画像として保存します。初期状態で有効です。この設定はいつでも無効にできます。</p>
+
+      <section aria-labelledby="data-heading">
+        <h2 id="data-heading" data-i18n="dataHeading">保存するデータ</h2>
+        <ul>
+          <li data-i18n="dataPage">表示中ページの画面、タイトル、URL、ファビコン</li>
+          <li data-i18n="dataOrder">最近使ったタブの順番</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="handling-heading">
+        <h2 id="handling-heading" data-i18n="handlingHeading">データの扱い</h2>
+        <ul>
+          <li data-i18n="handlingLocal">データはこのブラウザ内だけで処理し、外部へ送信しません</li>
+          <li data-i18n="handlingLimits">画像は幅448px以下、最大24枚、合計約2MBまで一時保存します</li>
+          <li data-i18n="handlingIncognito">シークレットタブは撮影しません</li>
+          <li data-i18n="handlingDelete">プレビューを無効にすると保存済み画像を削除します</li>
+        </ul>
+      </section>
+
+      <div class="actions">
+        <button id="enable" class="primary" data-i18n="enablePreviews">プレビューを有効にする</button>
+        <button id="disable" data-i18n="disablePreviews">プレビューを使わない</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p class="note" data-i18n="settingsNote">プレビューを使わなくても、ファビコンとタブ名で切り替えられます。この設定は拡張機能の詳細画面からいつでも変更できます。</p>
+    </main>
+  </body>
+</html>

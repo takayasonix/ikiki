@@ -1,0 +1,13 @@
+{
+  "name": "ikiki",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "preview": "node dev/server.js",
+    "package": "node scripts/package.mjs",
+    "store-images": "node scripts/store-images.mjs",
+    "check": "node --check background.js && node --check popup.js && node --check mru.js && node --check overlay.js && node --check previews.js && node --check switcher-view.js && node --check switcher-input.js && node --check window-layout.js && node --check shortcuts.js && node --check i18n.js"
+  }
+}

@@ -1,0 +1,38 @@
+# Website source stays local and must not be published.
+/website/
+
+# Dependencies and generated output
+node_modules/
+dist/
+.next/
+.vinext/
+coverage/
+*.tsbuildinfo
+
+# Local environment and credentials
+.env*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+*.pem
+*.key
+
+# Deployment state and tool caches
+.wrangler/
+.vercel/
+.cache/
+
+# Local metadata backups (never publish)
+.local-backups/
+
+# OS, editor and runtime files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local planning notes
+/LOCAL_NOTES.md

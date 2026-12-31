@@ -1,0 +1,120 @@
+{
+  "htmlLang": {
+    "message": "en"
+  },
+  "extName": {
+    "message": "ikiki — Back to recent tabs"
+  },
+  "extDescription": {
+    "message": "Switch between your five most recently used tabs with previews. Alt+Q on Windows, Option+Q on Mac."
+  },
+  "actionTitle": {
+    "message": "ikiki · Recent tabs"
+  },
+  "commandNext": {
+    "message": "Next recent tab"
+  },
+  "commandPrevious": {
+    "message": "Previous recent tab (reverse)"
+  },
+  "untitledTab": {
+    "message": "Untitled tab"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "recentTabs": {
+    "message": "Recently used tabs"
+  },
+  "currentTab": {
+    "message": " (current tab)"
+  },
+  "loading": {
+    "message": "Loading recent tabs…"
+  },
+  "shortcut": {
+    "message": "Shortcut"
+  },
+  "footerNext": {
+    "message": "for next"
+  },
+  "footerRelease": {
+    "message": "Release to open"
+  },
+  "footerReverse": {
+    "message": "Shift to reverse"
+  },
+  "shortcutSettings": {
+    "message": "Shortcut settings ↗"
+  },
+  "nextShortcutMissing": {
+    "message": "$SHORTCUT$ is not set. Assign it in shortcut settings.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "previousShortcutMissing": {
+    "message": "$SHORTCUT$ is not set. Use the left arrow key to move in reverse.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "openAnotherTab": {
+    "message": "Open another tab to switch to it from here."
+  },
+  "openTabFailed": {
+    "message": "Could not open the tab. Press Esc to close, then try again."
+  },
+  "settingsPageTitle": {
+    "message": "ikiki preview settings"
+  },
+  "settingsHeading": {
+    "message": "Preview settings"
+  },
+  "settingsLead": {
+    "message": "To help you recognize recent tabs, ikiki automatically captures the page you are viewing and saves it as a small image. Previews are on by default. You can turn them off at any time."
+  },
+  "dataHeading": {
+    "message": "Data saved"
+  },
+  "dataPage": {
+    "message": "An image of the visible page, plus its title, URL, and favicon"
+  },
+  "dataOrder": {
+    "message": "The order of your recently used tabs"
+  },
+  "handlingHeading": {
+    "message": "How data is handled"
+  },
+  "handlingLocal": {
+    "message": "Data is processed only in this browser and never sent elsewhere"
+  },
+  "handlingLimits": {
+    "message": "Images are kept temporarily: up to 448px wide, 24 images, and about 2MB in total"
+  },
+  "handlingIncognito": {
+    "message": "Incognito tabs are never captured"
+  },
+  "handlingDelete": {
+    "message": "Turning previews off deletes saved images"
+  },
+  "enablePreviews": {
+    "message": "Turn on previews"
+  },
+  "disablePreviews": {
+    "message": "Turn off previews"
+  },
+  "settingsNote": {
+    "message": "You can still switch tabs by favicon and title without previews. Change this setting at any time from the extension details page."
+  },
+  "previewsOn": {
+    "message": "Previews are on. Pages you view are captured automatically."
+  },
+  "previewsOff": {
+    "message": "Previews are off. Saved images have been deleted."
+  }
+}

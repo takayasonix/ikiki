@@ -1,0 +1,120 @@
+{
+  "htmlLang": {
+    "message": "ja"
+  },
+  "extName": {
+    "message": "ikiki — 最近のタブに戻る"
+  },
+  "extDescription": {
+    "message": "WindowsはAlt+Q、MacはOption+Qで直近5タブをMRU順に切り替えます。"
+  },
+  "actionTitle": {
+    "message": "ikiki · 最近のタブ"
+  },
+  "commandNext": {
+    "message": "最近のタブへ進む"
+  },
+  "commandPrevious": {
+    "message": "最近のタブを逆順に選ぶ"
+  },
+  "untitledTab": {
+    "message": "無題のタブ"
+  },
+  "tab": {
+    "message": "タブ"
+  },
+  "recentTabs": {
+    "message": "最近使ったタブ"
+  },
+  "currentTab": {
+    "message": "（現在のタブ）"
+  },
+  "loading": {
+    "message": "最近のタブを読み込み中…"
+  },
+  "shortcut": {
+    "message": "ショートカット"
+  },
+  "footerNext": {
+    "message": "で次へ"
+  },
+  "footerRelease": {
+    "message": "修飾キーを離して開く"
+  },
+  "footerReverse": {
+    "message": "Shiftで逆順"
+  },
+  "shortcutSettings": {
+    "message": "ショートカット設定 ↗"
+  },
+  "nextShortcutMissing": {
+    "message": "$SHORTCUT$が未設定です。ショートカット設定から割り当ててください。",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "previousShortcutMissing": {
+    "message": "$SHORTCUT$は未設定です。表示中は左矢印キーで逆方向へ移動できます。",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "openAnotherTab": {
+    "message": "別のタブを開くと、ここから切り替えられます。"
+  },
+  "openTabFailed": {
+    "message": "タブを開けませんでした。Escで閉じてやり直してください。"
+  },
+  "settingsPageTitle": {
+    "message": "ikikiのプレビュー設定"
+  },
+  "settingsHeading": {
+    "message": "プレビュー設定"
+  },
+  "settingsLead": {
+    "message": "最近使ったタブを見分けやすくするため、表示中のページを自動撮影して縮小画像として保存します。初期状態で有効です。この設定はいつでも無効にできます。"
+  },
+  "dataHeading": {
+    "message": "保存するデータ"
+  },
+  "dataPage": {
+    "message": "表示中ページの画面、タイトル、URL、ファビコン"
+  },
+  "dataOrder": {
+    "message": "最近使ったタブの順番"
+  },
+  "handlingHeading": {
+    "message": "データの扱い"
+  },
+  "handlingLocal": {
+    "message": "データはこのブラウザ内だけで処理し、外部へ送信しません"
+  },
+  "handlingLimits": {
+    "message": "画像は幅448px以下、最大24枚、合計約2MBまで一時保存します"
+  },
+  "handlingIncognito": {
+    "message": "シークレットタブは撮影しません"
+  },
+  "handlingDelete": {
+    "message": "プレビューを無効にすると保存済み画像を削除します"
+  },
+  "enablePreviews": {
+    "message": "プレビューを有効にする"
+  },
+  "disablePreviews": {
+    "message": "プレビューを使わない"
+  },
+  "settingsNote": {
+    "message": "プレビューを使わなくても、ファビコンとタブ名で切り替えられます。この設定は拡張機能の詳細画面からいつでも変更できます。"
+  },
+  "previewsOn": {
+    "message": "画面プレビューは有効です。閲覧中のページを自動撮影します。"
+  },
+  "previewsOff": {
+    "message": "画面プレビューは無効です。保存済みの画像は削除しました。"
+  }
+}

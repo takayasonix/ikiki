@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>ikiki · プロモーション画像</title>
+    <link rel="stylesheet" href="store.css">
+    <style>
+      /* Anchor to the fixed-size body: headless Chrome's window can be wider than a small image. */
+      body { position: relative; }
+      .brand { display: flex; align-items: center; font-weight: 700; letter-spacing: -.03em; }
+      h1 { margin: 0; font-weight: 700; letter-spacing: -.02em; line-height: 1.3; }
+      .panel { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: rgb(251 251 251 / 96%); border: 1px solid rgb(109 115 117 / 30%); box-shadow: 0 18px 44px rgb(46 48 110 / 20%); }
+      .card.selected { background: #b9d5d8; }
+      .card img { display: block; width: 100%; aspect-ratio: 1.6; object-fit: cover; box-shadow: 0 2px 6px rgb(0 0 0 / 14%); }
+      .label { display: flex; align-items: center; font-weight: 600; white-space: nowrap; overflow: hidden; }
+      .label img { width: 1.25em; height: 1.25em; aspect-ratio: 1; box-shadow: none; flex: none; }
+
+      body.small { width: 440px; height: 280px; padding: 26px 28px; }
+      .small .brand { gap: 10px; font-size: 30px; }
+      .small .brand img { width: 44px; height: 44px; }
+      .small h1 { margin-top: 10px; font-size: 25px; line-height: 1.25; }
+      .small .keys { position: absolute; top: 34px; right: 28px; font-size: 12px; }
+      .small .panel { position: absolute; left: 28px; right: 28px; bottom: 26px; gap: 3px; padding: 7px; border-radius: 16px; }
+      .small .card { padding: 6px; border-radius: 9px; }
+      .small .card img { border-radius: 5px; }
+      .small .label { display: none; }
+
+      body.marquee { width: 1400px; height: 560px; }
+      .marquee .copy { position: absolute; left: 88px; top: 66px; width: 500px; }
+      .marquee .brand { gap: 18px; font-size: 64px; }
+      .marquee .brand img { width: 88px; height: 88px; }
+      .marquee h1 { margin-top: 28px; font-size: 46px; white-space: nowrap; }
+      .marquee .copy p { margin: 18px 0 34px; color: #55566a; font-size: 21px; line-height: 1.7; }
+      .marquee .keys { font-size: 22px; }
+      .marquee .panel { position: absolute; left: 596px; top: 184px; width: 760px; gap: 4px; padding: 12px; border-radius: 26px; }
+      .marquee .card { padding: 9px; border-radius: 11px; }
+      .marquee .card img { border-radius: 8px; }
+      .marquee .label { gap: 7px; margin-top: 10px; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <div class="copy">
+      <div class="brand"><img src="/assets/icons/icon-1024.png" alt="">ikiki</div>
+      <h1><span data-en="Back to that tab">あのタブへ</span><br><span class="accent" data-en="Without missing a beat">もっと軽やかに</span></h1>
+      <p class="lead" hidden data-en="Research, write, and jump right back.<br>Your recent tabs, one shortcut away.">調べて、書いて、また戻る。<br>最近使ったタブを、ショートカットひとつで。</p>
+      <div class="keys"><span class="key">Alt / ⌥</span><span class="plus">＋</span><span class="key hot">Q</span></div>
+    </div>
+    <div class="panel"></div>
+    <script type="module">
+      import { english, sites, pageImage, faviconImage } from './sites.js';
+      if (english) {
+        document.documentElement.lang = 'en';
+        for (const element of document.querySelectorAll('[data-en]')) element.innerHTML = element.dataset.en;
+      }
+      const size = new URLSearchParams(location.search).get('size') || 'small';
+      document.body.className = size;
+      document.querySelector('.lead').hidden = size !== 'marquee';
+      const panel = document.querySelector('.panel');
+      sites.forEach((site, i) => {
+        const card = document.createElement('div');
+        card.className = `card${i === 1 ? ' selected' : ''}`;
+        const page = document.createElement('img');
+        page.alt = '';
+        page.src = pageImage(site);
+        const label = document.createElement('div');
+        label.className = 'label';
+        const icon = document.createElement('img');
+        icon.alt = '';
+        icon.src = faviconImage(site);
+        label.append(icon, site.title);
+        card.append(page, label);
+        panel.append(card);
+      });
+    </script>
+  </body>
+</html>

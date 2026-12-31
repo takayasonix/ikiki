@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "version": "1.0.1",
+  "description": "__MSG_extDescription__",
+  "minimum_chrome_version": "127",
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "32": "assets/icons/icon-32.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  },
+  "permissions": ["tabs", "storage", "scripting", "favicon"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["overlay.js"],
+    "run_at": "document_start"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["popup.html"],
+    "matches": ["http://*/*", "https://*/*"]
+  }],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_ui": { "page": "privacy.html", "open_in_tab": true },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_icon": {
+      "16": "assets/icons/icon-16.png",
+      "32": "assets/icons/icon-32.png"
+    }
+  },
+  "commands": {
+    "next-tab": {
+      "suggested_key": { "default": "Alt+Q", "mac": "Alt+Q" },
+      "description": "__MSG_commandNext__"
+    },
+    "previous-tab": {
+      "suggested_key": { "default": "Alt+Shift+Q", "mac": "Alt+Shift+Q" },
+      "description": "__MSG_commandPrevious__"
+    }
+  }
+}
