@@ -106,3 +106,7 @@ Chrome実機での確認項目：
 掲載用画像は `npm run store-images` で作り直せます。`assets/store/src/` のページをヘッドレスChromeで撮影します。スクリーンショットのタブ一覧は実際の `popup.css` と `switcher-view.js` で描画し、タブの中身は架空のサンプルです。
 
 公式サイトは https://ikiki.takayaso.com 、問い合わせ先は `contact@takayaso.com` です。プライバシーポリシーとサポートの公開URLは掲載文に反映済みです。新規Chromeプロフィールで実機確認してからアップロードしてください。
+
+## ライセンス
+
+[MIT License](LICENSE)
