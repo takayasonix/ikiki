@@ -1,8 +1,17 @@
 # ikiki
 
+**[Chromeウェブストアからインストール](https://chromewebstore.google.com/detail/hfpgmhfmfilgojnlbchjinoahcomgadb)** ・ [公式サイト](https://ikiki.takayaso.com)
+
 WindowsはAlt＋Q / Alt＋Shift＋Q、MacはOption＋Q / Option＋Shift＋Qで、現在のウィンドウの直近5タブを切り替えるビルド不要のChrome拡張（Manifest V3）です。Chrome 127以降に対応します。Chromeのサイドバーやトップバーを除いたページ表示領域の中央に、白い角丸パネルを枠なしで重ねます。画面プレビューとfavicon付きのタブを横並びにし、選択中のカードを淡い青緑で表示します。別のOSウィンドウは作りません。
 
 ## インストール
+
+1. [Chromeウェブストアのikikiのページ](https://chromewebstore.google.com/detail/hfpgmhfmfilgojnlbchjinoahcomgadb)を開き、「Chromeに追加」を押す。
+2. すでに開いているタブも含め、通常のWebページでAlt＋Q（Windows）/ Option＋Q（Mac）を押すと一覧が開きます。
+
+ショートカットが反応しない場合は、`chrome://extensions/shortcuts` で「最近のタブへ進む」の割り当てを確認してください。
+
+### ソースから読み込む（開発者向け）
 
 1. Chromeで `chrome://extensions` を開く。
 2. 右上の「デベロッパーモード」を有効にする。
@@ -11,7 +20,7 @@ WindowsはAlt＋Q / Alt＋Shift＋Q、MacはOption＋Q / Option＋Shift＋Qで�
 
 ### 以前のバージョンからの更新
 
-`chrome://extensions` のikikiカードで再読み込みを押してください。中央表示とプレビュー撮影のため、サイトへのアクセス権限が追加されています。権限の確認が表示された場合は内容を確認して有効にしてください。すでに開いている通常のWebページにも、最初のショートカット操作時に表示処理を追加します。ページを再読み込みすると修飾キー（WindowsはAlt、MacはOption）の早いキー解放も事前に検知できます。
+ストア版はChromeが自動で更新します。ソースから読み込んだ場合は、`chrome://extensions` のikikiカードで再読み込みを押してください。中央表示とプレビュー撮影のため、サイトへのアクセス権限が追加されています。権限の確認が表示された場合は内容を確認して有効にしてください。すでに開いている通常のWebページにも、最初のショートカット操作時に表示処理を追加します。ページを再読み込みすると修飾キー（WindowsはAlt、MacはOption）の早いキー解放も事前に検知できます。
 
 ショートカットが未設定と表示される場合は、`chrome://extensions/shortcuts` で「最近のタブへ進む」に上記のキーを割り当ててください。Chromeは他の拡張やOSとの競合時に、マニフェストの推奨キーを空欄にすることがあります。逆方向だけが空欄の場合は基本操作を未設定扱いにせず、表示中の左矢印キーを使える旨を案内します。
 
